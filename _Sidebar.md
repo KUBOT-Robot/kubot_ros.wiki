@@ -3,6 +3,7 @@
 
   * [Home](./Home)
   * [1.kubot_ros_workspace](./1.-kubot_ros_workspace)
+    * [kubot_init_env](./1.1-kubot_init_env)
   * [2.kubot_base_driver](./2.-kubot_base_driver)
     * [kubot_bringup](./2.1-kubot_bringup.launch)
     * [kubot_bringup_ekf](./2.2-kubot_bringup_ekf.launch)
