@@ -1,8 +1,8 @@
 [![robot](https://img.shields.io/badge/robot-KUBOT-orange)](http://www.shayangye.com)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-  * [Home](.Home)
-  * [1.kubot_ros_workspace](./kubot_ros_workspace)
+  * [Home](./Home)
+  * [1.kubot_ros_workspace](./1.-kubot_ros_workspace)
   * [2.kubot_base_driver](./2.)
     * [kubot_bringup](./2.%3A-kubot_bringup.launch)
     * [kubot_bringup_ekf](./Usage%3A-Default-mode-(enquire))
