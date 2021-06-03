@@ -2,27 +2,30 @@
 
 [![Youthbe](https://img.shields.io/youtube/channel/views/UC6m8mT2cRPTBeHxiUeFjKvA?label=Youtube)](https://www.youtube.com/channel/UC6m8mT2cRPTBeHxiUeFjKvA)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
 [![Robot-Link](https://img.shields.io/badge/Robot-Kubot2-orange)](https://www.cagebot.com/website/product_detailed/64/183)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
+ ![ex-kubot2-1](https://github.com/KUBOT-Robot/resource/blob/master/example/kubot2/1.png)
+
 | Item | Specifications |
 |   :--- |  :--------:   |
-|   **Model**   |   Kubot2 (CAGEBOT)   |
+|   **Model**   |   [Kubot2 (CAGEBOT)](https://www.cagebot.com/website/product_detailed/64/183)   |
 |   Driver Board   |   [Arduino mega 2560](https://store.arduino.cc/usa/mega-2560-r3), TB66 Motor Driver   |
 |	Lidar	|	2D, 360&ordm;, [Rplidar A1](http://www.slamtec.com/en/lidar/a1), 12 meter	|
 |	Camera	|	[Logitech® HD Webcam C615](https://www.logitech.com/assets/38467/4/hd-webcam-c615-gsw.pdf)	|
 |	IMU	|	GY85 9-axis IMU	|
 |	**Machanical**	|		|
-|   Dimensions   |   300 x 300 x 215 mm   |
+|   Dimensions   |   300 x 300 x 215 mm ±3 mm  |
 |   Payload   |   10 kg   |
-|   Weight   |   2.6 kg   |
+|   Weight   |   2.6 kg  ±20 g |
 |	Motor	|	[DC Carbon-brush motor 04type 1/139](http://www.shayangye.com/en/product-inner.aspx?f=s&i=73)	|
 |	Encoder	|	[7N14P2C](http://www.shayangye.com/en/product-inner.aspx?f=s&i=2198)	|
 |	Translational Velocity Max	|	0.5 m/s|
 |	Rotational Velocity Max	|	1.0 rad/s|
 |	Material	|	[CAGEBOT Plastic](https://www.cagebot.com/website/), Aluminum, Acrylic	|
 |	Motion model	|	Two-Wheel Differential drive 	|
+|   Wheel diameter  |   83 ±2 mm    |
+|   Wheel center distance   |   218 ±3 mm   |
 |   **Power**   |   |
 |   Battery   |   Lithium battery 22.2V 6S 2600mAh 35C XT60   |
 |   Battery display   |	  23.8~22.2V   |
