@@ -1,6 +1,6 @@
 # Coming soon
 
-[![Robot-Link](https://img.shields.io/badge/Robot-Kubot2-orange)](https://www.cagebot.com/website/product_detailed/64/183)
+[![Robot-Link](https://img.shields.io/badge/Robot Model-Kubot2-orange)](https://www.cagebot.com/website/product_detailed/64/183)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [![Youthbe](https://img.shields.io/youtube/channel/views/UC6m8mT2cRPTBeHxiUeFjKvA?label=Youtube)](https://www.youtube.com/channel/UC6m8mT2cRPTBeHxiUeFjKvA)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -27,12 +27,15 @@
 |   Wheel diameter  |   83 ±2 mm    |
 |   Wheel center distance   |   218 ±3 mm   |
 |   **Power**   |   |
-|   Battery   |   Lithium battery 22.2V 6S 2600mAh 35C XT60   |
-|   Battery display   |	  23.8~22.2V   |
+|   Battery   |   Lithium Battery 22.2V 6S 2600mAh 35C XT60 Connector  |
+|   Power display   |	  23.8~22.2V   |
 |   Power Button   |    Power ON/OFF button   |
 |	**IPC**	|	|
-|   [Raspberry Pi 3b+](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/) type   |   Ubuntu meta 16.04 + ROS Kinetic |
+|   [Raspberry Pi 3b+](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/) type   |   Ubuntu mate 16.04 + ROS Kinetic |
 |   [NVIDIA	Jetson nano developer kit](https://developer.nvidia.com/embedded/jetson-nano-developer-kit) type   |   Jetpack 4.5.1 + ROS Melodic   |
+
+**The above specifications can be adjusted according to your needs.**
+
 
 
 
@@ -59,7 +62,3 @@
 - ![#f03c15](https://via.placeholder.com/15/f03c15/000000?text=+) `#f03c15`
 - ![#c5f015](https://via.placeholder.com/15/c5f015/000000?text=+) `#c5f015`
 - ![#1589F0](https://via.placeholder.com/15/1589F0/000000?text=+) `#1589F0`
-
-<span style="color:red;">Word up</span>
-<span style="color:orange;">Word up</span>
-<span style="color:blue;">Word up</span>
