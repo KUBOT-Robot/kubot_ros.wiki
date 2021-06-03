@@ -24,8 +24,8 @@
 |	Rotational Velocity Max	|	1.0 rad/s|
 |	Material	|	[CAGEBOT Plastic](https://www.cagebot.com/website/), Aluminum, Acrylic	|
 |	Motion model	|	Two-Wheel Differential drive 	|
-|   Wheel diameter  |   83 ±2 mm    |
-|   Wheel center distance   |   218 ±3 mm   |
+|   Wheel diameter  |   171 ±2 mm    |
+|   Wheel center distance   |   247 ±2 mm   |
 |   **Power**   |   |
 |   Battery   |   Lithium Battery 22.2V 6S 2600mAh 35C XT60 Connector  |
 |   Power display   |	  23.8~22.2V   |
