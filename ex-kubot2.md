@@ -5,7 +5,7 @@
 [![Youthbe](https://img.shields.io/youtube/channel/views/UC6m8mT2cRPTBeHxiUeFjKvA?label=Youtube)](https://www.youtube.com/channel/UC6m8mT2cRPTBeHxiUeFjKvA)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-<img src="https://github.com/KUBOT-Robot/resource/blob/master/example/kubot2/1.jpeg" width="600">
+<img src="https://github.com/KUBOT-Robot/resource/blob/master/example/kubot2/1.jpeg" width="700">
 
 | Item | Specifications |
 |   :--- |  :--------:   |
