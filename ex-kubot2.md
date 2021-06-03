@@ -5,7 +5,7 @@
 [![Robot-Link](https://img.shields.io/badge/Robot-Kubot2-orange)](https://www.cagebot.com/website/product_detailed/64/183)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
- ![ex-kubot2-1](https://github.com/KUBOT-Robot/resource/blob/master/example/kubot2/1.png)
+ ![ex-kubot2-1](https://github.com/KUBOT-Robot/resource/blob/master/example/kubot2/1.jpeg)
 
 | Item | Specifications |
 |   :--- |  :--------:   |
