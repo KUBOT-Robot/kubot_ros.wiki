@@ -1,6 +1,6 @@
 # Coming soon
 
-[![Robot-Link](https://img.shields.io/badge/Robot Model-Kubot2-orange)](https://www.cagebot.com/website/product_detailed/64/183)
+[![Robot-Link](https://img.shields.io/badge/Robot-Model-Kubot2-orange)](https://www.cagebot.com/website/product_detailed/64/183)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [![Youthbe](https://img.shields.io/youtube/channel/views/UC6m8mT2cRPTBeHxiUeFjKvA?label=Youtube)](https://www.youtube.com/channel/UC6m8mT2cRPTBeHxiUeFjKvA)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
