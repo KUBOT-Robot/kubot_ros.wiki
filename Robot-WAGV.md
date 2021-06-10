@@ -12,15 +12,15 @@
 | Item | Specifications |
 |   :--- |  :--------:   |
 |   **Model**   |   WAGV   |
-|   Driver Board   |   Teensy 4.0, Motor Driver K045CQE   |
+|   Driver Board   |   [Teensy 4.0](https://www.pjrc.com/store/teensy40.html),  K045CQE Driver  |
 |	Lidar	|	2D, 180&ordm;, [SICK-TIM551](https://www.sick.com/ag/en/detection-and-ranging-solutions/2d-lidar-sensors/tim5xx/tim551-2050001/p/p343045), 10m	|
-|	Camera	|		|
+|	Camera	|	CMUcam5 Pixy   |
 |	IMU	|	MPU9250	|
 |	**Machanical**	|		|
 |   Dimensions   |   730 x 665 x 355 mm ±3 mm  |
 |   Payload   |   200 kg   |
 |   Weight   |   125 kg  ±2 kg |
-|	Motor	|	BLDC 150W Hollow Shaft Gearhead	|
+|	Motor	|	Hollow Shaft Gearhead BLDC 150W	|
 |	Translational Velocity Max	|	1.2 m/s|
 |	Rotational Velocity Max	|	1.8 rad/s|
 |	Material	|	Steel, Aluminum |
