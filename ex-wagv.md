@@ -15,13 +15,12 @@
 |	Camera	|		|
 |	IMU	|	MPU9250	|
 |	**Machanical**	|		|
-|   Dimensions   |   655 x 730 x 355 mm ±3 mm  |
-|   Payload   |   450 kg   |
+|   Dimensions   |   730 x 665 x 355 mm ±3 mm  |
+|   Payload   |   200 kg   |
 |   Weight   |   125 kg  ±2 kg |
 |	Motor	|	BLDC 150W Hollow Shaft Gearhead	|
-|	Encoder	|		|
-|	Translational Velocity Max	|	1.4 m/s|
-|	Rotational Velocity Max	|	2.0 rad/s|
+|	Translational Velocity Max	|	1.2 m/s|
+|	Rotational Velocity Max	|	1.8 rad/s|
 |	Material	|	Steel, Aluminum |
 |	Motion model	|	Two-Wheel Differential drive 	|
 |   Suspension   |   Swinging Arm   |

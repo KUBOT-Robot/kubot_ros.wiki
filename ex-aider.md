@@ -7,21 +7,22 @@
 
 <img src="https://github.com/KUBOT-Robot/resource/blob/master/example/aider/1.jpg" width="700">
 
+### This picture only supplies the reference, please take the actual product as the standard
+
 | Item | Specifications |
 |   :--- |  :--------:   |
-|   **Model**   |   WAGV   |
+|   **Model**   |   Aider   |
 |   Driver Board   |   Teensy 4.0, Motor Driver K045CQE   |
-|	Lidar	|	2D, 360&ordm;, [RPLIDAR A2 X2](https://www.slamtec.com/en/Lidar/A2), 12m	|
+|	Lidar	|	2D, 360&ordm;, [RPLIDAR A2 X2](https://www.slamtec.com/en/Lidar/A2), 15m	|
 |	Camera	|	Intell Realsense D435i	|
 |	IMU	|	MPU9250	|
 |	**Machanical**	|		|
-|   Dimensions   |   530 x 790 x 260 mm ±3 mm  |
-|   Payload   |   450 kg   |
-|   Weight   |   125 kg  ±2 kg |
+|   Dimensions   |   790 x 530 x 260 mm ±3 mm  |
+|   Payload   |   250 kg   |
+|   Weight   |   85 kg  ±2 kg |
 |	Motor	|	BLDC 150W Hollow Shaft Gearhead	|
-|	Encoder	|		|
-|	Translational Velocity Max	|	1.4 m/s|
-|	Rotational Velocity Max	|	2.0 rad/s|
+|	Translational Velocity Max	|	1.0 m/s|
+|	Rotational Velocity Max	|	1.5 rad/s|
 |	Material	|	Steel, Aluminum |
 |	Motion model	|	Two-Wheel Differential drive 	|
 |   Suspension   |   Sliding pillar   |
