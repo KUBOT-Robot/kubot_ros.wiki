@@ -9,6 +9,8 @@
 
 ### This picture only supplies the reference, please take the actual product as the standard
 
+---
+
 | Item | Specifications |
 |   :--- |  :--------:   |
 |   **Model**   |   Aider   |
@@ -36,6 +38,8 @@
 |   [NVIDIA	Jetson Xavier NX Developer Kit](https://developer.nvidia.com/embedded/jetson-xavier-nx-devkit) type   |   Jetpack 4.5.1 + ROS Melodic   |
 
 **The above specifications can be adjusted according to your needs.**
+
+---
 
  - [ ] Automatic charging module
  - [ ] Automatic roller module

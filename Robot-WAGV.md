@@ -7,11 +7,13 @@
 
 <img src="https://github.com/KUBOT-Robot/resource/blob/master/example/wagv/1.jpg" width="700">
 
+---
+
 | Item | Specifications |
 |   :--- |  :--------:   |
 |   **Model**   |   WAGV   |
 |   Driver Board   |   Teensy 4.0, Motor Driver K045CQE   |
-|	Lidar	|	2D, 270&ordm;, [SICK-TIM551](https://www.sick.com/ag/en/detection-and-ranging-solutions/2d-lidar-sensors/tim5xx/tim551-2050001/p/p343045), 10m	|
+|	Lidar	|	2D, 180&ordm;, [SICK-TIM551](https://www.sick.com/ag/en/detection-and-ranging-solutions/2d-lidar-sensors/tim5xx/tim551-2050001/p/p343045), 10m	|
 |	Camera	|		|
 |	IMU	|	MPU9250	|
 |	**Machanical**	|		|
@@ -35,6 +37,8 @@
 |   [NVIDIA	Jetson Xavier NX Developer Kit](https://developer.nvidia.com/embedded/jetson-xavier-nx-devkit) type   |   Jetpack 4.5.1 + ROS Melodic   |
 
 **The above specifications can be adjusted according to your needs.**
+
+---
 
  - [x] Automatic charging module
  - [x] Automatic roller module
