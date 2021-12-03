@@ -24,8 +24,8 @@
 |   Payload   |   500 kg   |
 |   Weight   |   85 kg  ±2 kg |
 |	Motor	|	Hollow Shaft Gearhead BLDC 150W	|
-|	Translational Velocity Max	|	0.5 m/s|
-|	Rotational Velocity Max	|	1.0 rad/s|
+|	Translational Velocity Max	|	1.0 m/s|
+|	Rotational Velocity Max	|	1.5 rad/s|
 |	Material	|	Steel, Aluminum |
 |	Motion model	|	Two-Wheel Differential drive 	|
 |   Suspension   |   Sliding pillar   |
