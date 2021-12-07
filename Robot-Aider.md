@@ -18,9 +18,9 @@
 |	Lidar	|	2D, 360&ordm;, [RPLIDAR A2 X2](https://www.slamtec.com/en/Lidar/A2), 15m	|
 |	Camera	|	Intell Realsense D435i	|
 |   QRcode Reader   |   [PCV100-F200](https://www.pepperl-fuchs.com/taiwan/zh/classid_2614.htm?view=productdetails&prodid=57025) |
-|	IMU	  |	MPU9250	  |
+|	IMU	  |	ITG3205 ADXL345 HMC5883L	|
 |	**Machanical**	|		|
-|   Dimensions   |   790 x 530 x 260 mm ±3 mm  |
+|   Dimensions   |   855 x 585 x 260 mm ±5 mm  |
 |   Payload   |   500 kg   |
 |   Weight   |   85 kg  ±2 kg |
 |	Motor	|	Hollow Shaft Gearhead BLDC 150W	|
@@ -35,7 +35,7 @@
 |   Battery   |   **BMS**,  Lithium Battery 7S, 33AH  |
 |   Power Button   |    Power ON/OFF button, Emergency stop button    |
 |	**IPC**	|	|
-|   [NVIDIA	Jetson Xavier NX Developer Kit](https://developer.nvidia.com/embedded/jetson-xavier-nx-devkit) type   |   Jetpack 4.5.1 + ROS Melodic   |
+|   [NVIDIA	Jetson Xavier NX Developer Kit](https://developer.nvidia.com/embedded/jetson-xavier-nx-devkit) type   |   Jetpack 4.6.1 + ROS Melodic   |
 
 **The above specifications can be adjusted according to your needs.**
 
