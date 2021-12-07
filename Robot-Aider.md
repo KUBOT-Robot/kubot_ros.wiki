@@ -27,7 +27,7 @@
 |	Material	|	Steel, Aluminum |
 |	Motion model	|	Two-Wheel Differential drive 	|
 |   Suspension   |   Sliding pillar   |
-|   Wheel diameter  |   85 ±2 mm    |
+|   Wheel diameter  |   150 ±2 mm    |
 |   Wheel center distance   |   440 ±5 mm   |
 |   **Power**   |   |
 |   Battery   |   **BMS**,  Lithium Battery 7S, 33AH  |
