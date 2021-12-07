@@ -5,7 +5,7 @@
 
 <img src="https://github.com/KUBOT-Robot/resource/blob/master/example/aider/1.jpg" width="700">
 
-### This picture only supplies the reference, please take the actual product as the standard.
+###### This picture only supplies the reference, please take the actual product as the standard.
 
 ---
 
