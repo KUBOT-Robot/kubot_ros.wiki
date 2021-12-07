@@ -3,7 +3,7 @@
 [![Youtube](https://img.shields.io/youtube/channel/views/UC6m8mT2cRPTBeHxiUeFjKvA?label=Youtube)](https://www.youtube.com/channel/UC6m8mT2cRPTBeHxiUeFjKvA)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-<img src="https://github.com/KUBOT-Robot/resource/blob/master/example/aider/1.jpg" width="700">
+<img src="https://github.com/KUBOT-Robot/resource/blob/master/example/follower/1.jpg" width="700">
 
 ###### This picture only supplies the reference, please take the actual product as the standard.
 
@@ -11,17 +11,16 @@
 
 |   Item |  Specifications   |
 |   :--- |  :--------:   |
-|   **Model**   |   Fullower   |
+|   **Model**   |   Follower   |
 |   Driver Board   |   [Teensy 4.0](https://www.pjrc.com/store/teensy40.html),  K045CQE Driver  |
 |	Lidar	|	2D, 360&ordm;, [RPLIDAR A2 X2](https://www.slamtec.com/en/Lidar/A2), 15m	|
 |	Camera	|	Intell Realsense D435i	|
-|   QRcode Reader   |   [PCV100-F200](https://www.pepperl-fuchs.com/taiwan/zh/classid_2614.htm?view=productdetails&prodid=57025) |
 |	IMU	  |	ITG3205 ADXL345 HMC5883L	|
 |	**Machanical**	|		|
-|   Dimensions   |   855 x 585 x 260 mm ±5 mm  |
-|   Payload   |   500 kg   |
-|   Weight   |   85 kg  ±2 kg |
-|	Motor	|	Hollow Shaft Gearhead BLDC 150W	|
+|   Dimensions   |   820 x 495 x 975 mm ±5 mm  |
+|   Payload   |   100 kg   |
+|   Weight   |   45 kg  ±2 kg |
+|	Motor	|	Wheel Hub BLDC Motor 100W	|
 |	Translational Velocity Max	|	1.0 m/s|
 |	Rotational Velocity Max	|	1.5 rad/s|
 |	Material	|	Steel, Aluminum |
@@ -33,7 +32,7 @@
 |   Battery   |   **BMS**,  Lithium Battery 7S, 33AH  |
 |   Power Button   |    Power ON/OFF button, Emergency stop button    |
 |	**IPC**	|	|
-|   [NVIDIA	Jetson Xavier NX Developer Kit](https://developer.nvidia.com/embedded/jetson-xavier-nx-devkit) type   |   Jetpack 4.6.1 + ROS Melodic   |
+|   [NVIDIA	Jetson nano Developer Kit](https://developer.nvidia.com/embedded/jetson-xavier-nx-devkit) type   |   Jetpack 4.6.1 + ROS Melodic   |
 
 **The above specifications can be adjusted according to your needs.**
 
