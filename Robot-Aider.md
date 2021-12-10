@@ -3,7 +3,7 @@
 [![Youtube](https://img.shields.io/youtube/channel/views/UC6m8mT2cRPTBeHxiUeFjKvA?label=Youtube)](https://www.youtube.com/channel/UC6m8mT2cRPTBeHxiUeFjKvA)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
-<img src="https://github.com/KUBOT-Robot/resource/blob/master/example/aider/3.jpg" width="700">
+<img src="https://github.com/KUBOT-Robot/resource/blob/master/example/aider/3.JPG" width="700">
 
 ###### This picture only supplies the reference, please take the actual product as the standard.
 
